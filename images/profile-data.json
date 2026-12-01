@@ -43,6 +43,12 @@
       "html_url": "https://github.com/RafyBhuiyan/Calender-Project"
     },
     {
+      "name": "ChokhAI-Aethermind2026",
+      "pushed_at": "2026-11-30T20:12:58Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/RafyBhuiyan/ChokhAI-Aethermind2026"
+    },
+    {
       "name": "Codeforces_Solution-cpp",
       "pushed_at": "2024-02-20T17:28:07Z",
       "stargazers_count": 0,
@@ -92,7 +98,7 @@
     },
     {
       "name": "RafyBhuiyan",
-      "pushed_at": "2026-11-29T12:16:22Z",
+      "pushed_at": "2026-11-30T14:04:45Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/RafyBhuiyan/RafyBhuiyan"
     },
@@ -127,14 +133,10 @@
       "html_url": "https://github.com/RafyBhuiyan/Toph_Solution"
     }
   ],
-  "followers": 36,
-  "updated": "2026-11-30",
+  "followers": 37,
+  "updated": "2026-12-01",
   "dashboard": {
     "calendar": [
-      {
-        "date": "2025-12-01",
-        "count": 0
-      },
       {
         "date": "2025-12-02",
         "count": 0
@@ -1589,7 +1591,11 @@
       },
       {
         "date": "2026-11-30",
-        "count": 4
+        "count": 5
+      },
+      {
+        "date": "2026-12-01",
+        "count": 2
       }
     ],
     "push_count": 8,
@@ -1608,31 +1614,31 @@
       }
     ],
     "event_limit_reached": false,
-    "commit_count": 60,
+    "commit_count": 62,
     "commits": [
+      {
+        "repo": "ChokhAI-Aethermind2026",
+        "sha": "471f5a8",
+        "message": "chore: add MIT license and update readme license reference",
+        "date": "2026-12-01T02:12:48.000+06:00",
+        "url": "https://github.com/RafyBhuiyan/ChokhAI-Aethermind2026/commit/471f5a880d706c87693463cbd171bda3a304434e"
+      },
+      {
+        "repo": "ChokhAI-Aethermind2026",
+        "sha": "fbd6a63",
+        "message": "docs: add comprehensive project README for ChokhAI teleradiology platform",
+        "date": "2026-12-01T02:02:17.000+06:00",
+        "url": "https://github.com/RafyBhuiyan/ChokhAI-Aethermind2026/commit/fbd6a63b7329ef8224c88a22d5e552a6aa86661c"
+      },
       {
         "repo": "RafyBhuiyan",
         "sha": "697cc0b",
         "message": "Remove personal introduction from README",
         "date": "2026-11-21T19:06:35.000+06:00",
         "url": "https://github.com/RafyBhuiyan/RafyBhuiyan/commit/697cc0b2a2940b6920fd2723b24d9e5a5e788dc4"
-      },
-      {
-        "repo": "Templates",
-        "sha": "3c30a4a",
-        "message": "Add string manipulation algorithms: Suffix Array, Trie, Z Algorithm, and Hashing",
-        "date": "2026-11-21T19:03:32.000+06:00",
-        "url": "https://github.com/RafyBhuiyan/Templates/commit/3c30a4aff3f8643c8b8fe688b47d180debd29e8e"
-      },
-      {
-        "repo": "RafyBhuiyan",
-        "sha": "caec44f",
-        "message": "Remove selected work section from README",
-        "date": "2026-11-21T01:23:08.000+06:00",
-        "url": "https://github.com/RafyBhuiyan/RafyBhuiyan/commit/caec44f2825edb8688af86adebb2bac7eaa07f3d"
       }
     ],
-    "since": "2026-11-01",
-    "until": "2026-11-30"
+    "since": "2026-11-02",
+    "until": "2026-12-01"
   }
 }

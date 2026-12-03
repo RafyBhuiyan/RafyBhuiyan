@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://my-portfolio-pi-ecru-92.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit my portfolio" /></a>
   <a href="https://www.linkedin.com/in/rafy-bhuiyan-870a85281"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:rafybhuiyan23@gmail.com"><img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Rafy" /></a>
+  <a href="mailto:rafybhuiyan23@gmail.com"><img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Me" /></a>
   <a href="https://codeforces.com/profile/Rafy55"><img src="https://img.shields.io/badge/Codeforces-Rafy55-1F2937?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white" alt="Codeforces profile: Rafy55" /></a>
 </p>
 
